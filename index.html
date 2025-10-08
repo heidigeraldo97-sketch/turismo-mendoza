@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo Mendoza</title>
+
+    <!-- Fuente de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+    <!-- Iconos de Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/gallery.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/faq.css">
+
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <img src="assets/logo.jpg" alt="Logo Turismo Mendoza">
+            <h1>Turismo Mendoza</h1>
+        </div>
+        <nav>
+    <ul>
+        <li><a href="#home"><i class="bi bi-house-door"></i> Inicio</a></li>
+        <li><a href="#cards"><i class="bi bi-map"></i> Excursiones</a></li>
+        <li><a href="#gallery"><i class="bi bi-image"></i> Galería</a></li>
+        <li><a href="#contact"><i class="bi bi-envelope"></i> Contacto</a></li>
+    </ul>
+</nav>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <section id="home">
+            <h2>Descubrí la magia de Mendoza</h2>
+            <p>Montañas, vino y aventura te esperan en el corazón de la Cordillera de los Andes.</p>
+        </section>
+
+        <!-- CARDS -->
+        <section id="cards">
+            <h2>Excursiones destacadas</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <img src="assets/aconcagua.jpg" alt="Aconcagua">
+                    <h3>Aconcagua</h3>
+                    <p>Explorá el pico más alto de América con nuestras excursiones guiadas.</p>
+                    <button>Ver más</button>
+                </div>
+                <div class="card">
+                    <img src="assets/ruta del vino.jpg" alt="Viñedos">
+                    <h3>Ruta del Vino</h3>
+                    <p>Visitá las bodegas más reconocidas y degustá los mejores Malbec del mundo.</p>
+                    <button>Ver más</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA -->
+        <section id="gallery">
+            <h2>Galería de paisajes</h2>
+            <div class="gallery">
+        <div class="gallery-item">
+                <img src="assets/parque gral san martin.jpg" alt="Parque" onclick="openModal(this)">
+            <p>Parque Gral. San Martín</p>
+                <img src="assets/puente del inca.jpg" alt="Puente"onclick="openModal(this)">
+            <p>Puente del Inca</p>
+                <img src="assets/cerro de la gloria.jpg" alt="Cerro"onclick="openModal(this)">
+            <p>Cerro de la Gloria</p>
+                <img src="assets/termas de cacheuta.jpg" alt="Cacheuta"onclick="openModal(this)">
+            <p>Termas de Cacheuta</p>
+                <div>
+                <img src="assets/viñedos de mza.jpg" alt="Viñedos"onclick="openModal(this)">
+            <p>Viñedos de Mendoza</p>
+                <img src="assets/alta montaña.jpg" alt="Alta Montaña"onclick="openModal(this)">
+            <p>Alta Montaña</p>
+                <img src="assets/bodega salentein.jpg" alt="Bodega salentein"onclick="openModal(this)">
+            <p>Bodega Salentein</p>
+                <img src="assets/las leñas.jpg" alt="Las Leñas"onclick="openModal(this)">
+            <p>Las Leñas</p>
+                <div></div>
+                
+</div>
+            </div>
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section id="contact">
+            <h2>Contáctanos</h2>
+            <form id="contact-form">
+                <label>Nombre:</label>
+                <input type="text" required>
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <label>Teléfono:</label>
+                <input type="tel">
+
+                <label>Motivo:</label>
+                <select>
+                    <option>Consulta general</option>
+                    <option>Reservas</option>
+                    <option>Precios</option>
+                </select>
+
+                <label>Preferencia de contacto:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="contacto" value="email"> Email</label>
+                    <label><input type="radio" name="contacto" value="telefono"> Teléfono</label>
+                </div>
+
+                <label>Comentario:</label>
+                <textarea></textarea>
+
+                <div class="buttons">
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+            </form>
+        </section>
+<!-- PREGUNTAS FRECUENTES -->
+<section id="faq">
+    <h2>Preguntas Frecuentes</h2>
+
+    <div class="accordion">
+        <button class="accordion-btn">¿Cuál es la mejor época para visitar Mendoza?</button>
+        <div class="accordion-content">
+            <p>La primavera y el otoño son ideales: clima templado, paisajes coloridos y menos turistas. Sin embargo, el invierno es perfecto para disfrutar la nieve en la cordillera.</p>
+        </div>
+    </div>
+
+    <div class="accordion">
+        <button class="accordion-btn">¿Ofrecen tours personalizados?</button>
+        <div class="accordion-content">
+            <p>Sí, organizamos tours a medida según tus intereses: vino, aventura, naturaleza o relax. Solo tenés que indicarlo en el formulario de contacto.</p>
+        </div>
+    </div>
+
+    <div class="accordion">
+        <button class="accordion-btn">¿Se necesita vehículo especial para las excursiones?</button>
+        <div class="accordion-content">
+            <p>No. Nosotros te trasladamos en combis y vans equipadas para montaña y caminos rurales.</p>
+        </div>
+    </div>
+
+    <div class="accordion">
+        <button class="accordion-btn">¿Cómo puedo pagar una reserva?</button>
+        <div class="accordion-content">
+            <p>Podés abonar con tarjeta, transferencia o efectivo en nuestra oficina en la ciudad de Mendoza.</p>
+        </div>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Turismo Mendoza | <i class="bi bi-geo-alt"></i> Mendoza, Argentina</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
